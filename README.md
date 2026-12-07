@@ -65,11 +65,60 @@ File/Format-Specific Information
     ```
   - Results are saved to the `output/` folder.
 
+### `Bag weights(diff).csv`
+- Number of variables: 3
+- Number of cases/rows: 30
+- Variable list: site_id, treatment, weight_diff
+- Abbreviations/info: "treatment" and "substrate" are synonymous. "Mixed" refers to a combination of all plastic types and leaf litter. weight_diff measured in grams (g)
+
+### `Macroplastics_Functional_Traits(CHIROPERCENTS) (1).csv`
+- Number of variables: 3
+- Number of cases/rows: 30
+- Variable list: substrate, subfam, abundance
+- Abbreviations/info: "subfam" refers to taxonomic level subfamily or tribe. "Mixed" refers to a combination of all plastic types and leaf litter. Abundance measured in raw taxa counts.
+
+### `Macroplastics_Functional_Traits(EDITED_PA).csv`
+- Number of variables: 39
+- Number of cases/rows: 30
+- Variable list: Taxa names were abbreviated with a four- or five-letter acronym to make data visualization easier. See ``
+
+### `Macroplastics_Functional_Traits(FFGBYSUB).csv`
+- Number of variables: 3
+- Number of cases/rows: 42
+- Variable list: substrate, feed, count
+- Abbreviations/info: "feed" refers to Functional Feeding Group. Functional Feeding Groups were assigned acronyms to ensure readability and accuracy. See ``. Count measured in raw taxa counts.
+
+### `Macroplastics_Functional_Traits(TRAITS_NEW).csv`
+- Number of variables: 7
+- Number of cases/rows: 39
+- Variable list: body size, voltinism, dispersal, respiration, ffg, diapause, locomotion
+- Abbreviations/info: All functional traits were assigned acronyms to ensure readability and accuracy. See ``.
+
+### `Macroplastics_Physical_Data(Sheet1).csv`
+- Number of variables: 6
+- Number of cases/rows: 30
+- Variable list: pH, conductivity (μS/cm), temp (°C), depth (cm), width (m), canopy cover (%)
+- Abbreviations/info: SD = standard deviation, Min = minimum, Max = maximum
+
+### `Macroplastics_Taxa(TAXAABUND).csv`
+- Number of variables: 41
+- Number of cases/rows: 30
+- Variable list: site_id, substrate, chironomini,tanytarsini,orthocladiinae,tanypodinae,atherix,tipula,simulium,hydropsyche,cheumatopsyche,parapsyche,chimarra,plectrocnemia,neureclipsis,polycentropus,stenonema,heptagenia,cinygmula,stenacron,isonychia,procloeon,anafroptilum,labiobaetis,baetis,caenis,agnetina,acroneuria,perlinella,perlesta,leuctra,paraleuctra,nigronia,boyeria,stenogomphurus,physa,pisidium,oligochaeta,psephenus herricki,dineutus,entomobryidae
+- Abbreviations/info: site_id refers to rebar number.
+
+### `Bag weights(diff).csv`
+- Number of variables: 3
+- Number of cases/rows: 30
+- Variable list, defining any abbreviations, units of measure, codes or symbols used: Weight_diff measured in grams (g)
+- Missing data codes:
+- Specialized formats or other abbreviations used:
+
+
 Methodological Information
 --------------------------
  
 - Description of methods used for collection/generation of data: Mesh bags contained various plastic and leaf litter treatments. Bags were attached to metal rebar embedded in the stream bank and deployed on June 3, 2025. They were left undisturbed for 28 days and were collected on July 1, 2025. Macroinvertebrates were counted and identified using a taxonomic key (Merritt et al., 2019) to the lowest possible taxonomic level, typically subfamily or genus, depending on specimen quality and the accessibility of identification. We assigned taxa functional trait designations based on Schriever and Lytle (2016). Trait states were recorded in a functional trait matrix.
-- Methods for processing the data: Raw abundances were digitized into .csv files and functional trait states were transformed into presence/absence data and digitized into a .csv file. Data were cleaned in R using packages `dplyr` and `tidyr`. Diversity metrics were calculated in `macroplastic_diversity.R` using the `vegan` package. 
+- Methods for processing the data: Raw abundances were digitized into .csv files and functional trait states were transformed into presence/absence data and digitized into a .csv file. Data were cleaned in R using packages `dplyr` and `tidyr`. Diversity metrics were calculated in `macroplastic_diversity.R` using the `vegan` package. Final files: ``
 - Environmental/experimental conditions: Environmental conditions remained relatively stable throughout the study period.
 - Quality-assurance procedures: Missing data are coded as "NA".
 - People involved with sample collection, processing, analysis and/or submission: 

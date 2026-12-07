@@ -63,7 +63,7 @@ Data & File Overview
 
 Additional related data collected that was not included in the current data package: .csv files will be included in a GitHub repository link once it is published.
 Software- or instrument-specific information needed to interpret the data, including software and hardware version numbers:
---> R version 4.x, packages: `vegan`, `ggplot2`, `ggsci`, `dplyr`, `stringr`, `FD`, `SYNCSA`, `dunn.test`, `tidyr`, `scales`, `patchwork`
+--> R version 4.6.2, packages: `vegan`, `ggplot2`, `ggsci`, `dplyr`, `stringr`, `FD`, `SYNCSA`, `dunn.test`, `tidyr`, `scales`, `patchwork`
 
 File/Format-Specific Information
 --------------------------------

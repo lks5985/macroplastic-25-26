@@ -38,7 +38,25 @@ Data & File Overview
 --------------------
 
 ### File list:
-R script for analyses of macroinvertebrate data. Calculates diversity metrics (e.g., richness, Shannon, Simpson) of macroplastic items by [rebar location / plastic type] and produces [plots / summary tables]. Contains analyses of Taxa Richness, Shannon Diversity Index, Simpson Diversity Index, Functional Rao's Quadratic Entropy, Functional Dispersion, NMDS of taxa community dissimilarity, etc.
+`Bag weights(diff).csv`. Lists weight differences for each substrate and rebar location (calculated by subtracting final dry weight from initial weight).
+
+`Macroplastics_Functional_Traits(CHIROPERCENTS) (1).csv`. Lists abundances of subfamilies/tribes under the family Chironomidae for each substrate.
+
+`Macroplastics_Functional_Traits(EDITED_PA).csv`. Presence/Absence data for each substrate and rebar location.
+
+`Macroplastics_Functional_Traits(FFGBYSUB).csv`. Lists counts of macroinvertebrates belonging to one of seven functional feeding groups for each substrate.
+
+`Macroplastics_Functional_Traits(FT METADATA) (1).csv`. Defines a number identifier (acronym) for each functional trait state. 
+
+`Macroplastics_Functional_Traits(TAXA METADATA) (1).csv`. Defines a four- to five-letter acronym for each taxa collected in the sample.
+
+`Macroplastics_Functional_Traits(TRAITS_NEW).csv`. Assigns functional trait states of all measured functional traits to each taxa collected in the sample.
+
+`Macroplastics_Physical_Data(Sheet1).csv`. Lists mean, standard deviation, minimum, and maximum values for environmental variables collected throughout the course of the study.
+
+`Macroplastics_Taxa(TAXAABUND).csv`. Lists abundances of all taxa collected for each substrate and rebar location.
+
+`macroplastic_diversity.R` R script for analyses of macroinvertebrate data. Calculates diversity metrics (e.g., richness, Shannon, Simpson) of macroplastic items by [rebar location / plastic type] and produces [plots / summary tables]. Contains analyses of Taxa Richness, Shannon Diversity Index, Simpson Diversity Index, Functional Rao's Quadratic Entropy, Functional Dispersion, NMDS of taxa community dissimilarity, etc.
 
 ### Additional notes:
 
@@ -121,7 +139,7 @@ Methodological Information
 --------------------------
  
 - Description of methods used for collection/generation of data: Mesh bags contained various plastic and leaf litter treatments. Bags were attached to metal rebar embedded in the stream bank and deployed on June 3, 2025. They were left undisturbed for 28 days and were collected on July 1, 2025. Macroinvertebrates were counted and identified using a taxonomic key (Merritt et al., 2019) to the lowest possible taxonomic level, typically subfamily or genus, depending on specimen quality and the accessibility of identification. We assigned taxa functional trait designations based on Schriever and Lytle (2016). Trait states were recorded in a functional trait matrix.
-- Methods for processing the data: Raw abundances were digitized into .csv files and functional trait states were transformed into presence/absence data and digitized into a .csv file. Data were cleaned in R using packages `dplyr` and `tidyr`. Diversity metrics were calculated in `macroplastic_diversity.R` using the `vegan` package. Final files: ``
+- Methods for processing the data: Raw abundances were digitized into .csv files and functional trait states were transformed into presence/absence data and digitized into a .csv file. Data were cleaned in R using packages `dplyr` and `tidyr`. Diversity metrics were calculated in `macroplastic_diversity.R` using the `vegan` package.
 - Environmental/experimental conditions: Environmental conditions remained relatively stable throughout the study period.
 - Quality-assurance procedures: Missing data are coded as "NA".
 - People involved with sample collection, processing, analysis and/or submission: 

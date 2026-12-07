@@ -33,6 +33,8 @@ Creative Commons Attribution 4.0 International (CC BY 4.0)
 This dataset is not yet published. Please contact Lelia Shaffer, lks5985@psu.edu
 before using it. A formal citation will be added once it is released.
 
+### Links to other publicly accessible locations of the data:
+[(https://github.com/lks5985/macroplastic-25-26) ](https://github.com/lks5985/macroplastic-25-26)
 
 Data & File Overview
 --------------------

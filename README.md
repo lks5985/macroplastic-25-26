@@ -80,19 +80,19 @@ File/Format-Specific Information
 ### `Macroplastics_Functional_Traits(EDITED_PA).csv`
 - Number of variables: 39
 - Number of cases/rows: 30
-- Variable list: Taxa names were abbreviated with a four- or five-letter acronym to make data visualization easier. See ``
+- Variable list: Taxa names were abbreviated with a four- or five-letter acronym to make data visualization easier. See `Macroplastics_Physical_Data(Sheet1).csv`.
 
 ### `Macroplastics_Functional_Traits(FFGBYSUB).csv`
 - Number of variables: 3
 - Number of cases/rows: 42
 - Variable list: substrate, feed, count
-- Abbreviations/info: "feed" refers to Functional Feeding Group. Functional Feeding Groups were assigned acronyms to ensure readability and accuracy. See ``. Count measured in raw taxa counts.
+- Abbreviations/info: "feed" refers to Functional Feeding Group. Functional Feeding Groups were assigned acronyms to ensure readability and accuracy. See `Macroplastics_Functional_Traits(FT METADATA) (1).csv`. Count measured in raw taxa counts.
 
 ### `Macroplastics_Functional_Traits(TRAITS_NEW).csv`
 - Number of variables: 7
 - Number of cases/rows: 39
 - Variable list: body size, voltinism, dispersal, respiration, ffg, diapause, locomotion
-- Abbreviations/info: All functional traits were assigned acronyms to ensure readability and accuracy. See ``.
+- Abbreviations/info: All functional traits were assigned acronyms to ensure readability and accuracy. See `Macroplastics_Functional_Traits(FT METADATA) (1).csv`.
 
 ### `Macroplastics_Physical_Data(Sheet1).csv`
 - Number of variables: 6
@@ -106,12 +106,15 @@ File/Format-Specific Information
 - Variable list: site_id, substrate, chironomini,tanytarsini,orthocladiinae,tanypodinae,atherix,tipula,simulium,hydropsyche,cheumatopsyche,parapsyche,chimarra,plectrocnemia,neureclipsis,polycentropus,stenonema,heptagenia,cinygmula,stenacron,isonychia,procloeon,anafroptilum,labiobaetis,baetis,caenis,agnetina,acroneuria,perlinella,perlesta,leuctra,paraleuctra,nigronia,boyeria,stenogomphurus,physa,pisidium,oligochaeta,psephenus herricki,dineutus,entomobryidae
 - Abbreviations/info: site_id refers to rebar number.
 
-### `Bag weights(diff).csv`
+### `Macroplastics_Functional_Traits(FT METADATA) (1).csv`
 - Number of variables: 3
 - Number of cases/rows: 30
-- Variable list, defining any abbreviations, units of measure, codes or symbols used: Weight_diff measured in grams (g)
-- Missing data codes:
-- Specialized formats or other abbreviations used:
+- Variable list: Functional Trait, Description, Acronym
+
+### `Macroplastics_Physical_Data(Sheet1).csv`
+- Number of variables: 2
+- Number of cases/rows: 39
+- Variable list: Taxa, Taxa Acronym
 
 
 Methodological Information

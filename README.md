@@ -68,10 +68,10 @@ File/Format-Specific Information
 Methodological Information
 --------------------------
  
-Description of methods used for collection/generation of data: Mesh bags contained various plastic and leaf litter treatments. Bags were attached to metal rebar embedded in the stream bank and deployed on June 3, 2025. They were left undisturbed for 28 days and were collected on July 1, 2025. Macroinvertebrates were counted and identified using a taxonomic key (Merritt et al., 2019) to the lowest possible taxonomic level, typically subfamily or genus, depending on specimen quality and the accessibility of identification. We assigned taxa functional trait designations based on Schriever and Lytle (2016). Trait states were recorded in a functional trait matrix.
-Methods for processing the data: Raw abundances were digitized into .csv files and functional trait states were transformed into presence/absence data and digitized into a .csv file. Data were cleaned in R using packages `dplyr` and `tidyr`. Diversity metrics were calculated in `macroplastic_diversity.R` using the `vegan` package. Final files: `[filename].csv`, 
-Environmental/experimental conditions: Environmental conditions remained relatively stable throughout the study period.
-Describe any quality-assurance procedures performed on the data: Missing data are coded as "NA".
-People involved with sample collection, processing, analysis and/or submission: 
-- Data collection: Emily Roush and Bekah Whiteman
-- Taxa identification: Ibrahim Fagbohun and Michael Skvarla
+- Description of methods used for collection/generation of data: Mesh bags contained various plastic and leaf litter treatments. Bags were attached to metal rebar embedded in the stream bank and deployed on June 3, 2025. They were left undisturbed for 28 days and were collected on July 1, 2025. Macroinvertebrates were counted and identified using a taxonomic key (Merritt et al., 2019) to the lowest possible taxonomic level, typically subfamily or genus, depending on specimen quality and the accessibility of identification. We assigned taxa functional trait designations based on Schriever and Lytle (2016). Trait states were recorded in a functional trait matrix.
+- Methods for processing the data: Raw abundances were digitized into .csv files and functional trait states were transformed into presence/absence data and digitized into a .csv file. Data were cleaned in R using packages `dplyr` and `tidyr`. Diversity metrics were calculated in `macroplastic_diversity.R` using the `vegan` package. 
+- Environmental/experimental conditions: Environmental conditions remained relatively stable throughout the study period.
+- Quality-assurance procedures: Missing data are coded as "NA".
+- People involved with sample collection, processing, analysis and/or submission: 
+  - Data collection: Emily Roush and Bekah Whiteman
+  - Taxa identification: Ibrahim Fagbohun and Michael Skvarla

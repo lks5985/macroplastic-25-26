@@ -14,10 +14,10 @@ General Information
 - Alternate Contact(s): msw5688@psu.edu, jfs6745@psu.edu
 
 ### Date of data collection/creation:
-<!-- 20250603 - 20250701 -->
+20250603 - 20250701
 
 ### Geographic location of data collection:
-<!-- Petersburg, Pennsylvania, Huntingdon County, USA, 40.644068, -77.931582 +/- 50m --> 
+Petersburg, Pennsylvania, Huntingdon County, USA, 40.644068, -77.931582 +/- 50m
 
 ### Funders and sponsors of data collection:
 This study was funded by the Summer 2025 College of Ag Sciences Undergraduate Research Award, made possible through the Pennsylvania State University College of Agricultural Sciences Office of the Dean, the Office for Undergraduate Education, the Office for Research and Graduate Education, and the generous support of donors to the College of Agricultural Sciences.

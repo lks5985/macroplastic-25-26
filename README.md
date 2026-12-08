@@ -30,8 +30,7 @@ Sharing/Access Information
 Creative Commons Attribution 4.0 International (CC BY 4.0)
 
 ### Recommended citation for the data:
-This dataset is not yet published. Please contact Lelia Shaffer, lks5985@psu.edu
-before using it. A formal citation will be added once it is released.
+Shaffer, Lelia; Ward, Mason; Sweetman, Jon (2026). Data and Code for "Functional and taxonomic similarity of macroinvertebrate communities across plastic and leaf-litter substrates" [Data set]. Scholarsphere. https://doi.org/10.26207/0tkn-yb64
 
 ### Links to other publicly accessible locations of the data:
 [(https://github.com/lks5985/macroplastic-25-26) ](https://github.com/lks5985/macroplastic-25-26)
